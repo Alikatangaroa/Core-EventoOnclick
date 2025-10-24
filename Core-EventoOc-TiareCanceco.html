@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento Onclick</title>
+    <link rel="stylesheet" href="../Core-EventoOnclick/Core-EventoOc-TiareCanceco.css">
+</head>
+<body>
+    <header>
+        <h2>Petlopedia</h2>
+        <input type="text" placeholder="Buscar mascotas">
+        <button id="btn-sesion" onclick="cambiarsesion()">Iniciar Sesión</button>
+    </header>
+
+    <main>
+        <div class="infoanimales">
+            <section>
+                <h3>Gato Atigrado</h3>
+                <p><em>sustantivo</em></p>
+                <p>Plural: Gatos Atigrados</p>
+                <p>Un gato con un pelaje distintivo que presenta rayas, puntos o patrones en remolino, usualmente con una marca en forma de "M" en su frente</p>
+                <p><span class="likes">2</span> Me gusta</p>
+                <button class="like"onclick="darLike(this)">Me gusta</button>
+            </section>
+
+            <section>
+                <h3>Golden Retriever</h3>
+                <p><em>sustantivo</em></p>
+                <p>Plural Golden Retrievers</p>
+                <p>Una raza de perro amistosa, inteligente y devota, conocida por su pelaje dorado y su habilidad para recuperar objetos sin dañarlos</p>
+                <p><span class="likes">1</span> Me gusta</p>
+                <button class="like" onclick="darLike(this)">Me gusta</button>
+            </section>
+        </div>
+        
+        <div class="infoTI">
+            <section>
+                <p>Petlopedia está detenida por TI</p>'
+                <button id="btn-definicion" onclick="agregarDefinicion(this)">Agregar Defición</button>
+            </section>
+        </div>
+
+    </main>
+
+    <script src="../Core-EventoOnclick/Core-EventoOc-TiareCanceco.js"></script>    
+</body>
+</html>

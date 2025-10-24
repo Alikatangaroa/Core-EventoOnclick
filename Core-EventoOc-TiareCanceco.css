@@ -1,0 +1,70 @@
+body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: whitesmoke;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: rgb(167, 166, 166);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2{
+    margin: 0;
+}
+
+header input{
+    width: 50%;
+    padding: 5px;
+    border-radius: 3px;    
+}
+
+header button {
+    background-color: rgba(35, 148, 240, 0.836);
+    color:blanchedalmond;
+    padding: 5px 10px;
+}
+
+main{
+    width: 100%;
+    max-width: 1850px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 70% 30%;
+    grid-template-areas: "infoanimales infoTI";
+    gap: 20px;
+    padding: 0 10px;
+}
+
+.infoanimales{
+    grid-area: infoanimales;
+    display: grid;
+    gap: 20px; 
+}
+
+.infoTI{
+    grid-area: infoTI;
+}
+
+section{
+    border: 1px solid black;
+    padding: 15px;
+    border-radius: 3px;   
+    
+}
+
+section button.like {
+    background-color: rgba(247, 188, 99, 0.397);
+}
+
+
+#btn-definicion{
+    background-color: green;
+    color: wheat;
+    padding: 5px 10px;
+}
+
